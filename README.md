@@ -1,5 +1,6 @@
 # Calidad de Software
 
+# Andy Morales
 Este repositorio tiene como objetivo documentar y apoyar los conceptos fundamentales de la materia **Calidad de Software**, con especial atención a la validación del software mediante pruebas automatizadas.
 
 ## Introducción
